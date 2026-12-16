@@ -111,13 +111,14 @@
     "files.insertFinalNewline",
     "scm.diffDecorations",
     "editor.snippetSuggestions",
+    "editor.fontFamily",
   ],
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.minimap.autohide": "mouseover",
   "editor.minimap.scale": 2,
   "editor.cursorBlinking": "expand",
   "window.titleSeparator": " / ",
-  "window.title": "${rootName}${separator}${profileName}${separator}Shehzad",
+  "window.title": "${rootName}${separator}${profileName}${separator}Shehzad - Powered by Chai ☕",
   "[cpp]": {
     "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
   },
@@ -136,4 +137,13 @@
   "scm.diffDecorations": "none",
   "editor.snippetSuggestions": "top",
   "update.showReleaseNotes": false,
+  "explorer.confirmDelete": false,
+  "explorer.confirmPasteNative": false,
+  "terminal.integrated.initialHint": false,
+  "editor.fontFamily": "'JetBrains Mono', 'Droid Sans Mono', monospace",
+  "[lua]": {
+    "editor.defaultFormatter": "sumneko.lua"
+  },
+  "git.enableSmartCommit": true,
+  "git.confirmSync": false,
 }

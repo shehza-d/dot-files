@@ -1,8 +1,7 @@
 {
   "editor.lineNumbers": "on",
   "editor.cursorSurroundingLines": 5,
-  "workbench.colorTheme": "Luca Pacioli - Smooth",
-  "editor.fontSize": 26,
+  "editor.fontSize": 32,
   "screencastMode.keyboardOptions": {
     "showCommandGroups": true,
     "showKeys": false,
@@ -29,7 +28,6 @@
   "workbench.editor.enablePreview": false,
   "liveServer.settings.donotShowInfoMsg": true,
   "explorer.confirmDelete": false,
-  "window.commandCenter": false,
   "workbench.startupEditor": "none",
   "git.openRepositoryInParentFolders": "never",
   "explorer.confirmDragAndDrop": false,
@@ -49,5 +47,9 @@
   "html.hover.documentation": false,
   "css.hover.documentation": false,
   "terminal.integrated.initialHint": false,
+  "editor.fontFamily": "'JetBrains Mono', 'Droid Sans Mono', monospace",
+  "editor.fontLigatures": false,
+  "workbench.colorTheme": "Luca Pacioli - Smooth",
+  "window.commandCenter": false,
 }
 

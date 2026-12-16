@@ -79,7 +79,7 @@
 	"theme": {
 		"mode": "dark",
 		"light": "One Light",
-		"dark": "Proto Monokai V (Soft)",
+		"dark": "Luca Pacioli - Smooth",
 	},
 	// "profiles": {
 	// "CP Mode": {
@@ -101,4 +101,5 @@
 	// "show_completion_documentation": false,
 	// "inline_code_actions": false
 	"languages": { "C++": { "formatter": "language_server" } },
+	"buffer_font_features": { "calt": false },
 }

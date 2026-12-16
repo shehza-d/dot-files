@@ -54,5 +54,7 @@
     "strings": "off",
   },
   "editor.snippetSuggestions": "top",
+  "editor.fontLigatures": true,
+  "js/ts.updateImportsOnFileMove.enabled": "always",
   "window.commandCenter": false,
 }
